@@ -234,11 +234,11 @@ var smsChangedListener = function(e) {
                             } else if (recipient.thumbnail) {
                                 imageUrl = 'data:image/jpeg;base64,' + recipient.thumbnail
                             } else {
-                                imageUrl = 'chip_person.png'
+                                imageUrl = '/assets/images/chip_person.png'
                             }
                         } else {
                             name = thread.recipients.map(function(recipient) { return recipient.name }).join(', ')
-                            imageUrl = 'chip_group.png'
+                            imageUrl = '/assets/images/chip_group.png'
                         }
 
                         document.getElementById('sms-top').style.display = 'block'

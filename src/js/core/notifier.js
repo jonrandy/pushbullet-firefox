@@ -172,7 +172,7 @@ var notify = function(options) {
 
 						options.buttons.unshift({
 								'title': title,
-								'iconUrl': 'assets/images/action_overflow.png',
+								'iconUrl': '/assets/images/action_overflow.png',
 								'onclick': function() {
 										openMore(options)
 								}
@@ -228,7 +228,7 @@ var notify = function(options) {
 						// Auto-dismiss after specified duration if requireInteraction is not supported
 						if (pb.browser === 'firefox' && options.key !== 'update') {
 								setTimeout(function() {
-										chrome.notifications.clear(options.key, function() {})
+										silentClear(options.key)
 								}, timeOnScreen(options))
 						}
 				}
@@ -246,7 +246,7 @@ var notify = function(options) {
 						existing.onclose = null
 				}
 
-				chrome.notifications.clear(options.key, function() {
+				silentClear(options.key, function() {
 						createNotification()
 				})
 		}
@@ -256,8 +256,52 @@ var timeOnScreen = function(options) {
 		return options.priority && options.priority > 0 ? 25 * 1000 : 15 * 1000
 }
 
-pb.notifier.dismiss = function(key) {
+// Clear a notification without it being treated as the user closing it. Firefox doesn't tell us
+// byUser in onClosed, so anything we clear ourselves is flagged here and ignored by the listener
+var silentClears = {}
+var silentClear = function(key, callback) {
+		silentClears[key] = true
 		chrome.notifications.clear(key, function(wasCleared) {
+				if (!wasCleared) {
+						delete silentClears[key]
+				}
+				if (callback) {
+						callback(wasCleared)
+				}
+		})
+}
+
+// Used by the popup, which only gets a plain-data copy of pb.notifier.active (functions can't be
+// sent in messages), so clicks and closes are sent back here to run against the real objects
+pb.notifier.runClick = function(key) {
+		var notification = pb.notifier.active[key]
+		if (notification && notification.onclick) {
+				notification.onclick()
+		}
+}
+
+pb.notifier.runButtonClick = function(key, index) {
+		var notification = pb.notifier.active[key]
+		var button = notification && notification.allButtons && notification.allButtons[index]
+		if (button && button.onclick) {
+				button.onclick()
+		}
+}
+
+pb.notifier.close = function(key, quiet) {
+		var notification = pb.notifier.active[key]
+		if (notification) {
+				if (!quiet && notification.onclose) {
+						notification.onclose()
+				}
+				delete pb.notifier.active[key]
+				pb.dispatchEvent('notifications_changed')
+		}
+		silentClear(key)
+}
+
+pb.notifier.dismiss = function(key) {
+		silentClear(key, function(wasCleared) {
 				pb.log('Dismissed ' + key)
 				delete pb.notifier.active[key]
 				pb.dispatchEvent('notifications_changed')
@@ -306,8 +350,12 @@ var setUpNotificationListeners = function() {
 						}
 
 						if (pb.browser == 'firefox') {
-								// byUser is not supported by Firefox
-								return
+								// byUser is not supported by Firefox, so treat any close we didn't trigger ourselves as the user
+								if (silentClears[key]) {
+										delete silentClears[key]
+										return
+								}
+								byUser = true
 						}
 
 						var notification = pb.notifier.active[key]
@@ -355,6 +403,9 @@ var setUpNotificationListeners = function() {
 ///////////////////////////////////////////////////////////////////////////////////////////////////
 ///////////////////////////////////////////////////////////////////////////////////////////////////
 ///////////////////////////////////////////////////////////////////////////////////////////////////
+
+setUpNotificationListeners()
+listenersSetUp = true
 
 var moreWindows = {}
 var moreOptions = {}

@@ -68,7 +68,7 @@
 }
 .fake-notification-button {
     overflow: hidden;
-    cursor: default;
+    cursor: pointer;
     padding: 0 16px;
 }
 .fake-notification-button:hover {

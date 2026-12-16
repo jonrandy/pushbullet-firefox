@@ -182,8 +182,13 @@ chrome.runtime.onMessage.addListener(function(message, sender, sendResponse) {
         if (pb.openChat) {
             pb.openChat(message.mode, message.other)
         }
+    } else if (message.type === 'notificationClick') {
+        pb.notifier.runClick(message.key)
+    } else if (message.type === 'notificationButtonClick') {
+        pb.notifier.runButtonClick(message.key, message.index)
+    } else if (message.type === 'notificationClose') {
+        pb.notifier.close(message.key, message.quiet)
     }
-    return true
 })
 
 // Notify all extension pages when pb data changes

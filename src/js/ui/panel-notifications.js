@@ -39,13 +39,13 @@ var setupAutoDismiss = function() {
         
         if (timeRemaining <= 0) {
             // Already older than 2 minutes, dismiss immediately
-            clearNotification(notification)
+            clearNotification(notification, true)
         } else {
             // Set timer to dismiss after remaining time
             autoDismissTimers[key] = setTimeout(function() {
                 if (pb.notifier.active[key]) {
                     console.log('Auto-dismissing notification after 2 minutes:', key)
-                    clearNotification(notification)
+                    clearNotification(notification, true)
                 }
                 delete autoDismissTimers[key]
             }, timeRemaining)
@@ -88,7 +88,23 @@ var updateNotifications = function() {
         keys.forEach(function(key) {
             var options = pb.notifier.active[key]
 
-            notificationsHolder.insertBefore(fakeNotifications.renderNotification(options, function() {
+            // The copy of the notification we get from the background has no functions, so
+            // send clicks back to the background to run the real handlers
+            var rendered = Object.assign({}, options, {
+                onclick: function() {
+                    
+                    chrome.runtime.sendMessage({ type: 'notificationClick', key: key })
+                },
+                allButtons: (options.allButtons || []).map(function(button, index) {
+                    return Object.assign({}, button, {
+                        onclick: function() {
+                            chrome.runtime.sendMessage({ type: 'notificationButtonClick', key: key, index: index })
+                        }
+                    })
+                })
+            })
+
+            notificationsHolder.insertBefore(fakeNotifications.renderNotification(rendered, function() {
                 clearNotification(options)
             }), notificationsHolder.firstChild)
         })
@@ -98,18 +114,19 @@ var updateNotifications = function() {
     }
 }
 
-var clearNotification = function(options) {
+var clearNotification = function(options, auto) {
     // Clear the auto-dismiss timer if it exists
     if (autoDismissTimers[options.key]) {
         clearTimeout(autoDismissTimers[options.key])
         delete autoDismissTimers[options.key]
     }
     
-    chrome.notifications.clear(options.key, function(wasCleared) {
-        delete pb.notifier.active[options.key]
-        pb.dispatchEvent('notifications_changed')
-        if (options.onclose) {
-            options.onclose()
-        }
-    })
+    // The background runs onclose (unless this is just the panel's auto-dismiss), removes its own
+    // copy and clears the browser notification
+    chrome.runtime.sendMessage({ type: 'notificationClose', key: options.key, quiet: !!auto })
+
+    // pb.dispatchEvent in the popup is a proxy that only messages the background, so fire the
+    // event on this window directly to make the list re-render
+    delete pb.notifier.active[options.key]
+    window.dispatchEvent(new CustomEvent('notifications_changed'))
 }
