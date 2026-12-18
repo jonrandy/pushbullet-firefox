@@ -7,6 +7,9 @@ var textMappings = {
     'heading-faqs': 'faqs',
     'darkmode-label': 'darkmode_label',
     'darkmode-desc': 'darkmode_desc',
+    'colorscheme-system': 'colorscheme_system',
+    'colorscheme-light': 'colorscheme_light',
+    'colorscheme-dark': 'colorscheme_dark',
     'background-permission-label': 'option_background_permission',
     'background-permission-desc': 'option_background_permission_desc',
     'tabs-permission-label': 'option_tabs_permission',
@@ -58,12 +61,10 @@ window.init = function() {
 
         if (pb.local.user.pro) {
             document.getElementById('ribbon').style.display = 'block'
-
-            if (pb.settings.darkMode) {
-                document.body.classList.add('darkmode')
-            }
         }
     }
+
+    applyColorScheme()
 
     setUpOptions()
 
@@ -111,15 +112,10 @@ var setUpOptions = function() {
 }
 
 var setUpDarkModeOption = function() {
-    var checkbox = document.getElementById('darkmode-checkbox')
-    checkbox.checked = pb.settings['darkMode']
-    checkbox.onclick = function() {
-        if (checkbox.checked && !pb.local.user.pro) {
-            checkbox.checked = false
-            showProPrompt()
-        } else {
-            optionChanged('darkMode', checkbox.checked)
-        }
+    var select = document.getElementById('colorscheme-select')
+    select.value = pb.settings.colorScheme
+    select.onchange = function() {
+        optionChanged('colorScheme', select.value)
     }
 }
 
@@ -340,11 +336,7 @@ var optionChanged = function(key, value) {
     pb.saveSettings()
     pb.loadSettings()
 
-    if (pb.local.user.pro && pb.settings.darkMode) {
-        document.body.classList.add('darkmode')
-    } else {
-        document.body.classList.remove('darkmode')
-    }
+    applyColorScheme()
 }
 
 var showProPrompt = function() {

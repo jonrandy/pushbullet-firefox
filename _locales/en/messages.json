@@ -324,7 +324,16 @@
         "message": "Dark mode"
     },
     "darkmode_desc": {
-        "message": "An alternative color scheme with a dark background and lighter text."
+        "message": "Choose a light or dark color scheme, or follow your system's setting."
+    },
+    "colorscheme_system": {
+        "message": "System"
+    },
+    "colorscheme_light": {
+        "message": "Light"
+    },
+    "colorscheme_dark": {
+        "message": "Dark"
     },
     "pushbullet_pro": {
         "message": "Pushbullet Pro"

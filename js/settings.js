@@ -10,7 +10,7 @@ pb.addEventListener('signed_in', function(e) {
 
 pb.loadSettings = function() {
     pb.settings = {
-        'darkMode': localStorage['darkMode'] === 'true',
+        'colorScheme': localStorage['colorScheme'] || (localStorage['darkMode'] === 'true' ? 'dark' : 'system'),
         'openMyLinksAutomatically': localStorage['openMyLinksAutomatically'] !== 'false',
         'onlyShowTitles': localStorage['onlyShowTitles'] === 'true',
         'playSound': localStorage['playSound'] === 'true',

@@ -18,6 +18,24 @@ window.addEventListener('blur', function() {
     }
 })
 
+var colorSchemeQuery = window.matchMedia('(prefers-color-scheme: dark)')
+var colorSchemeInUse = false
+
+// Applies the Light / Dark / System setting to the current page
+var applyColorScheme = function() {
+    colorSchemeInUse = true
+
+    var scheme = pb.settings.colorScheme
+    var dark = scheme == 'dark' || (scheme != 'light' && colorSchemeQuery.matches)
+    document.body.classList.toggle('darkmode', dark)
+}
+
+colorSchemeQuery.addEventListener('change', function() {
+    if (colorSchemeInUse) {
+        applyColorScheme()
+    }
+})
+
 var onload = function() {
     onload = null
     window.pb = chrome.extension.getBackgroundPage().pb

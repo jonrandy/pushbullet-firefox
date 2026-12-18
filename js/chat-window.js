@@ -36,9 +36,7 @@ onFocusChanged = function() {
 var setUp = function() {
     moment.locale(navigator.language)
     
-    if (pb.local.user.pro && pb.settings.darkMode) {
-        document.body.classList.add('darkmode')
-    }
+    applyColorScheme()
     
     setUpInput()
 

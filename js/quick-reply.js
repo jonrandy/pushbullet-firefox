@@ -1,9 +1,7 @@
 'use strict'
 
 window.init = function() {
-    if (pb.local.user.pro && pb.settings.darkMode) {
-        document.body.classList.add('darkmode')
-    }
+    applyColorScheme()
 
     var banner = document.getElementById('banner')
     if (!pb.local.user.pro && pb.local.user.reply_count_quota) {

@@ -81,9 +81,7 @@ var setUp = function() {
         return
     }
 
-    if (pb.local.user.pro && pb.settings.darkMode) {
-        document.body.classList.add('darkmode')
-    }
+    applyColorScheme()
 
     document.getElementById('sign-out-link').onclick = function() {
         pb.signOut()

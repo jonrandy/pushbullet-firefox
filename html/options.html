@@ -108,13 +108,13 @@
                     <div id="category-general">
                         <p id="heading-general" class="section-heading"></p>
                         <div id="darkmode-option" class="option">
-                            <label class="option-label">
-                                <div class="switch">
-                                    <input type="checkbox" id="darkmode-checkbox">
-                                    <span class="slider round"></span>
-                                </div>
-                                <span id="darkmode-label" class="option-title"></span>
-                                <img src="/img/ribbon.png" class="ribbon-small">
+                            <label class="option-label" for="colorscheme-select" style="padding-left:48px;">
+                                <span id="darkmode-label" class="option-title" style="margin-left:0;"></span>
+                                <select id="colorscheme-select" style="margin-left:6px;">
+                                    <option value="system" id="colorscheme-system"></option>
+                                    <option value="light" id="colorscheme-light"></option>
+                                    <option value="dark" id="colorscheme-dark"></option>
+                                </select>
                             </label>
                             <div id="darkmode-desc" class="option-desc"></div>
                         </div>
