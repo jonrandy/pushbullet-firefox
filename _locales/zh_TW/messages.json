@@ -113,12 +113,6 @@
     "option_background_permission_desc": {
         "message": "讓 Pushbullet 在背景運作，即使關閉所有分頁依然可以正常接收通知。"
     },
-    "option_use_dark_icon": {
-        "message": "使用黑色圖示"
-    },
-    "option_use_dark_icon_desc": {
-        "message": "使工具列上的圖示變爲灰黑色調"
-    },
     "option_notification_duration": {
         "message": "通知顯示時間長度"
     },

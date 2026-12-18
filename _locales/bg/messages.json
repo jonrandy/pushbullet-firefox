@@ -116,12 +116,6 @@
     "option_background_permission_desc": {
         "message": "Това ще ви позволи да виждате вашите съобщения, без да се налага да държите отворен прозореца на браузъра."
     },
-    "option_use_dark_icon": {
-        "message": "Да се използва тъмна икона"
-    },
-    "option_use_dark_icon_desc": {
-        "message": "Това ще направи нашата икона в лентата тъмно сива."
-    },
     "option_notification_duration": {
         "message": "Автоматично скриване на известията след"
     },

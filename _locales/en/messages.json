@@ -131,12 +131,6 @@
     "option_hosts_permission_desc": {
         "message": "Pushbullet needs additional permissions to push images and files from some websites."
     },
-    "option_use_dark_icon": {
-        "message": "Use dark icon"
-    },
-    "option_use_dark_icon_desc": {
-        "message": "This will make our toolbar icon a dark gray."
-    },
     "option_notification_duration": {
         "message": "Hide notifications automatically after"
     },

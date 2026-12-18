@@ -113,12 +113,6 @@
     "option_background_permission_desc": {
         "message": "Это позволит вам видеть уведомления даже при закрытом окне браузера."
     },
-    "option_use_dark_icon": {
-        "message": "Использовать тёмную иконку"
-    },
-    "option_use_dark_icon_desc": {
-        "message": "Это сделает иконку в тулбаре тёмно-серой."
-    },
     "option_notification_duration": {
         "message": "Автоматически скрывать уведомления через"
     },

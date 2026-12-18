@@ -113,12 +113,6 @@
     "option_background_permission_desc": {
         "message": "هذا سوف يتيح لك مشاهدة إشعاراتك دون الحاجة إلى إبقاء نافذة المتصفح مفتوحة."
     },
-    "option_use_dark_icon": {
-        "message": "رموز داكنة"
-    },
-    "option_use_dark_icon_desc": {
-        "message": "هذا سيجعل رمز شريط الأدوات رمادي اللون."
-    },
     "option_notification_duration": {
         "message": "إخفاء الإشعارات تلقائياً بعد"
     },

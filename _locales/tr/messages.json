@@ -113,12 +113,6 @@
     "option_background_permission_desc": {
         "message": "Bildirimleri tarayıcıyı açık tutmak zorunda kalmadan görmenize olanak sağlar."
     },
-    "option_use_dark_icon": {
-        "message": "Karanlık ikon kullan"
-    },
-    "option_use_dark_icon_desc": {
-        "message": "Araç çubuğundaki ikonun rengini koyu griye dönüştür."
-    },
     "option_notification_duration": {
         "message": "Bildirimleri şu kadar sonra otomatik gizle"
     },

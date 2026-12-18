@@ -119,12 +119,6 @@
     "option_background_permission_desc": {
         "message": "勾选后 Pushbullet 成为后台应用程序，即使在所有浏览器的标签页关闭后依然可以正常接收通知。"
     },
-    "option_use_dark_icon": {
-        "message": "使用灰黑图标"
-    },
-    "option_use_dark_icon_desc": {
-        "message": "勾选后使工具栏图标变成灰黑配色"
-    },
     "option_notification_duration": {
         "message": "通知同步的显示时间长度"
     },

@@ -113,12 +113,6 @@
     "option_background_permission_desc": {
         "message": "To bo omogočilo, da vidiš obvestila brez, da bi moral/a vedno imeti odprto vsaj eno okno brskalnika."
     },
-    "option_use_dark_icon": {
-        "message": "Uporabi temno ikono"
-    },
-    "option_use_dark_icon_desc": {
-        "message": "To bo spremenilo našo ikono v orodni vrstici v temno sivo."
-    },
     "option_notification_duration": {
         "message": "Avtomatično skrij obvestila po"
     },

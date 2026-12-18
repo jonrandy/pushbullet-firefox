@@ -13,8 +13,6 @@ var textMappings = {
     'tabs-permission-desc': 'option_tabs_permission_desc',
     'hosts-permission-label': 'option_hosts_permission',
     'hosts-permission-desc': 'option_hosts_permission_desc',
-    'dark-icon-label': 'option_use_dark_icon',
-    'dark-icon-desc': 'option_use_dark_icon_desc',
     'notification-count-label': 'option_show_notification_count',
     'notification-count-desc': 'option_show_notification_count_desc',
     'open-automatically-label': 'option_open_my_pushes_automatically',
@@ -86,7 +84,6 @@ var setUpOptions = function() {
 
     setUpDarkModeOption()
 
-    basicOption('dark-icon-checkbox', 'useDarkIcon')
     basicOption('notification-count-checkbox', 'showNotificationCount')
     basicOption('open-automatically-checkbox', 'openMyLinksAutomatically')
     basicOption('auto-attach-link-checkbox', 'automaticallyAttachLink')

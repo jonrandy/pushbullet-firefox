@@ -113,12 +113,6 @@
     "option_background_permission_desc": {
         "message": "ตัวเลือกนี้จะทำให้คุณสามารถดูการแจ้งเตือนโดยไม่ต้องเปิดหน้าต่างเบราว์เซอร์ทิ้งไว้"
     },
-    "option_use_dark_icon": {
-        "message": "ใช้ไอคอนสีเข้ม"
-    },
-    "option_use_dark_icon_desc": {
-        "message": "ตัวเลือกนี้จะทำให้ไอคอนบนแถบเครื่องมือเปลี่ยนเป็นสีเทาเข้ม"
-    },
     "option_notification_duration": {
         "message": "ซ่อนการแจ้งเตือนอัตโนมัติหลังจาก"
     },

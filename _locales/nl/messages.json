@@ -113,12 +113,6 @@
     "option_background_permission_desc": {
         "message": "Hiermee kun je meldingen zien zonder je browser open te hoeven houden."
     },
-    "option_use_dark_icon": {
-        "message": "Donker pictogram gebruiken"
-    },
-    "option_use_dark_icon_desc": {
-        "message": "Donkergrijs werkbalkpictogram weergeven."
-    },
     "option_notification_duration": {
         "message": "Meldingen automatisch verbergen na"
     },

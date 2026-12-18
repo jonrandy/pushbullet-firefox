@@ -113,12 +113,6 @@
     "option_background_permission_desc": {
         "message": "Ini akan memungkinkan Anda melihat notifikasi tanpa harus membuat jendela peramban tetap terbuka."
     },
-    "option_use_dark_icon": {
-        "message": "Gunakan ikon gelap"
-    },
-    "option_use_dark_icon_desc": {
-        "message": "Ini akan membuat ikon bilah alat berwarna abu-abu gelap."
-    },
     "option_notification_duration": {
         "message": "Sembunyikan notifikasi secara otomatis setelah"
     },

@@ -113,12 +113,6 @@
     "option_background_permission_desc": {
         "message": "Detta gör att du kan se dina meddelanden utan att behöva hålla ett webbläsarfönster öppet."
     },
-    "option_use_dark_icon": {
-        "message": "Använd mörk ikon"
-    },
-    "option_use_dark_icon_desc": {
-        "message": "Detta gör vår verktygsfältsikon mörkgrå."
-    },
     "option_notification_duration": {
         "message": "Dölja meddelanden automatiskt efter"
     },

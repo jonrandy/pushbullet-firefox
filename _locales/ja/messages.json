@@ -113,12 +113,6 @@
     "option_background_permission_desc": {
         "message": "ブラウザを開いたままにしなくても通知を確認できるようになります。"
     },
-    "option_use_dark_icon": {
-        "message": "ダークアイコンを使用"
-    },
-    "option_use_dark_icon_desc": {
-        "message": "ツールバーのアイコンをダークグレーにします。"
-    },
     "option_notification_duration": {
         "message": "通知を自動的に隠すまでの時間："
     },

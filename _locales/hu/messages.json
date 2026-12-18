@@ -113,12 +113,6 @@
     "option_background_permission_desc": {
         "message": "Ez lehetővé teszi, hogy lássa az értesítéseit anélkül, hogy egy böngészőablakot nyitva tartana."
     },
-    "option_use_dark_icon": {
-        "message": "Sötét ikon használata"
-    },
-    "option_use_dark_icon_desc": {
-        "message": "Ez az eszköztár ikont szürkére színezi."
-    },
     "option_notification_duration": {
         "message": "Értesítések elrejtése automatikusan"
     },

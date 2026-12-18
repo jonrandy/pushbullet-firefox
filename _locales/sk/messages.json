@@ -113,12 +113,6 @@
     "option_background_permission_desc": {
         "message": "Umožní vám vidieť vaše oznámenia bez toho, aby ste museli mať otvorené okno v prehliadači."
     },
-    "option_use_dark_icon": {
-        "message": "Použiť tmavú ikonu"
-    },
-    "option_use_dark_icon_desc": {
-        "message": "Ikona v paneli nástrojov bude tmavo šedá."
-    },
     "option_notification_duration": {
         "message": "Skryť oznámenia automaticky po"
     },

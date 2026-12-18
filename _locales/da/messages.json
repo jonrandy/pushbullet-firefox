@@ -113,12 +113,6 @@
     "option_background_permission_desc": {
         "message": "Dette vil gøre dig i stand til at se dine notifikationer uden at have et browservindue åbent."
     },
-    "option_use_dark_icon": {
-        "message": "Brug mørkt ikon"
-    },
-    "option_use_dark_icon_desc": {
-        "message": "Dette vil gøre vores værktøjslinie-ikon mørkegråt."
-    },
     "option_notification_duration": {
         "message": "Skjul mine notifikationer automatisk efter"
     },

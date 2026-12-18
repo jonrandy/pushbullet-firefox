@@ -113,12 +113,6 @@
     "option_background_permission_desc": {
         "message": "Permite que você veja suas notificações sem precisar ter uma janela do navegador aberta."
     },
-    "option_use_dark_icon": {
-        "message": "Usar ícone escuro"
-    },
-    "option_use_dark_icon_desc": {
-        "message": "Usa um ícone cinza escuro na barra de ferramentas."
-    },
     "option_notification_duration": {
         "message": "Ocultar notificações automaticamente após"
     },

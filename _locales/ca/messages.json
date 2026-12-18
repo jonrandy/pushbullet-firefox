@@ -113,12 +113,6 @@
     "option_background_permission_desc": {
         "message": "Això li permetrà veure les notificacions sense necessitat de mantenir una finestra del navegador oberta."
     },
-    "option_use_dark_icon": {
-        "message": "Utilitza Icona fosca"
-    },
-    "option_use_dark_icon_desc": {
-        "message": "Això posarà la nostra icona de la barra d'eines en gris fosc."
-    },
     "option_notification_duration": {
         "message": "Amaga notificacions automàticament després de"
     },

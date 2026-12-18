@@ -113,12 +113,6 @@
     "option_background_permission_desc": {
         "message": "Acest lucru vă va permite să vedeți notificările fără a menține o fereastră de browser deschisă."
     },
-    "option_use_dark_icon": {
-        "message": "Utilizează iconiță întunecată"
-    },
-    "option_use_dark_icon_desc": {
-        "message": "Această acțiune va transforma iconița într-un gri închis."
-    },
     "option_notification_duration": {
         "message": "Ascunde notificările automat după"
     },

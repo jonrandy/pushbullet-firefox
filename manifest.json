@@ -17,22 +17,19 @@
     "contextMenus",
     "cookies",
     "notifications",
+    "theme",
     "idle",
     "https://*.pushbullet.com/*",
     "http://*.pushbullet.com/*",
     "http://localhost:20807/*"
   ],
   "optional_permissions": [
-    "background",
     "tabs",
     "https://*/*",
     "http://*/*"
   ],
   "browser_action": {
-    "default_icon": {
-      "19": "icon_19.png",
-      "38": "icon_38.png"
-    },
+    "default_icon": "icon.svg",
     "default_title": "Pushbullet",
     "default_popup": "panel.html"
   },
@@ -63,7 +60,8 @@
       "log-request.js",
       "pong.js",
       "keyboard-shortcuts.js",
-      "main.js"
+      "main.js",
+      "toolbar-icon.js"
     ],
     "persistent": true
   },

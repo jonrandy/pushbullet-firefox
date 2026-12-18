@@ -119,12 +119,6 @@
     "option_background_permission_desc": {
         "message": "Cela vous permettra de voir vos notifications sans devoir garder une fenêtre de votre navigateur ouverte."
     },
-    "option_use_dark_icon": {
-        "message": "Utiliser une icône sombre"
-    },
-    "option_use_dark_icon_desc": {
-        "message": "Cela rendra notre icône de la barre d'outil gris foncé."
-    },
     "option_notification_duration": {
         "message": "Masquer les notifications automatiquement après"
     },

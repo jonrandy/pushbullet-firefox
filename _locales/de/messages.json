@@ -116,12 +116,6 @@
     "option_background_permission_desc": {
         "message": "Mitteilungen anzeigen, auch wenn der Browser geschlossen ist."
     },
-    "option_use_dark_icon": {
-        "message": "Dunkles Icon verwenden"
-    },
-    "option_use_dark_icon_desc": {
-        "message": "Toolbar-Icon dunkelgrau darstellen."
-    },
     "option_notification_duration": {
         "message": "Ausblenden von Benachrichtigungen automatisch nach"
     },

@@ -13,7 +13,6 @@ pb.loadSettings = function() {
         'darkMode': localStorage['darkMode'] === 'true',
         'openMyLinksAutomatically': localStorage['openMyLinksAutomatically'] !== 'false',
         'onlyShowTitles': localStorage['onlyShowTitles'] === 'true',
-        'useDarkIcon': localStorage['useDarkIcon'] === 'true',
         'playSound': localStorage['playSound'] === 'true',
         'showMirrors': localStorage['showMirrors'] !== 'false',
         'showContextMenu': localStorage['showContextMenu'] !== 'false',
@@ -69,40 +68,16 @@ pb.updateIcon = function() {
         return
     }
 
-    if (pb.settings.useDarkIcon) {
-        chrome.browserAction.setIcon({
-            'path': {
-                '19': 'icon_19_gray.png',
-                '38': 'icon_38_gray.png'
-            }
-        })
-    } else {
-        chrome.browserAction.setIcon({
-            'path': {
-                '19': 'icon_19.png',
-                '38': 'icon_38.png'
-            }
-        })
-    }
-
     if (pb.isSnoozed()) {
         chrome.browserAction.setBadgeText({ 'text': 'zzz' })
 
-        if (pb.settings.useDarkIcon) {
-            chrome.browserAction.setBadgeBackgroundColor({ 'color': '#76c064' })
-        } else {
-            chrome.browserAction.setBadgeBackgroundColor({ 'color': '#4a4a4a' })
-        }
+        chrome.browserAction.setBadgeBackgroundColor({ 'color': '#4a4a4a' })
     } else {
         var notificationCount = Object.keys(pb.notifier.active).length
         chrome.browserAction.setBadgeText({
             'text': (notificationCount > 0 && pb.settings.showNotificationCount) ? '' + notificationCount : ''
         })
 
-        if (pb.settings.useDarkIcon) {
-            chrome.browserAction.setBadgeBackgroundColor({ 'color': '#4ab367' })
-        } else {
-            chrome.browserAction.setBadgeBackgroundColor({ 'color': '#e85845' })
-        }
+        chrome.browserAction.setBadgeBackgroundColor({ 'color': '#e85845' })
     }
 }

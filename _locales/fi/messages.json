@@ -113,12 +113,6 @@
     "option_background_permission_desc": {
         "message": "Näin voit nähdä ilmoitukset tarvitsematta pitää selaimen ikkunaa auki."
     },
-    "option_use_dark_icon": {
-        "message": "Käytä tummaa kuvaketta"
-    },
-    "option_use_dark_icon_desc": {
-        "message": "Tämä tekee työkalurivin kuvakkeesta tummanharmaan."
-    },
     "option_notification_duration": {
         "message": "Piilota ilmoitukset automaattisesti"
     },

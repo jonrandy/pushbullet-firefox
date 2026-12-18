@@ -113,12 +113,6 @@
     "option_background_permission_desc": {
         "message": "אופציה זו תאפשר לך לראות את ההתראות שלך גם בלי הצורך להשאיר את הדפדפן שלך פתוח."
     },
-    "option_use_dark_icon": {
-        "message": "השתמש בסמל כהה"
-    },
-    "option_use_dark_icon_desc": {
-        "message": "פעולה זו תשנה את צבע הסמל שלנו בסרגל הכלים לאפור כהה."
-    },
     "option_notification_duration": {
         "message": "הסתר התראות מיד לאחר"
     },

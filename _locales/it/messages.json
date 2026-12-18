@@ -113,12 +113,6 @@
     "option_background_permission_desc": {
         "message": "Questo ti permetterà di vedere le tue notifiche senza dover tenere aperta una finestra del browser."
     },
-    "option_use_dark_icon": {
-        "message": "Icona scura"
-    },
-    "option_use_dark_icon_desc": {
-        "message": "Questo renderà scura l'icona della barra."
-    },
     "option_notification_duration": {
         "message": "Nascondi automaticamente le notifiche dopo"
     },

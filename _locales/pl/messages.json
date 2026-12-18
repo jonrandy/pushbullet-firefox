@@ -113,12 +113,6 @@
     "option_background_permission_desc": {
         "message": "Ta opcja pozwala wyświetlać powiadomienia bez potrzeby utrzymywania otwartego okna przeglądarki."
     },
-    "option_use_dark_icon": {
-        "message": "Używaj ciemnej ikony"
-    },
-    "option_use_dark_icon_desc": {
-        "message": "Ta opcja zmienia kolor ikony na pasku narzędzi na ciemno szary."
-    },
     "option_notification_duration": {
         "message": "Ukrywaj powiadomienia automatycznie po"
     },
