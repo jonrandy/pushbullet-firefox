@@ -1,7 +1,0 @@
-.DS_Store
-dist
-build
-test-build
-node_modules
-*.xpi
-*.zip
