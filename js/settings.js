@@ -61,8 +61,16 @@ pb.isSnoozed = function() {
     return pb.settings.snoozedUntil > Date.now()
 }
 
+// null resets to Firefox's automatic choice of text colour
+pb.setBadgeTextColor = function(color) {
+    if (chrome.browserAction.setBadgeTextColor) {
+        chrome.browserAction.setBadgeTextColor({ 'color': color })
+    }
+}
+
 pb.updateIcon = function() {
     if (!localStorage.apiKey) {
+        pb.setBadgeTextColor(null)
         chrome.browserAction.setBadgeBackgroundColor({ 'color': '#e85845' })
         chrome.browserAction.setBadgeText({ 'text': '1' })
         return
@@ -71,6 +79,7 @@ pb.updateIcon = function() {
     if (pb.isSnoozed()) {
         chrome.browserAction.setBadgeText({ 'text': 'zzz' })
 
+        pb.setBadgeTextColor(null)
         chrome.browserAction.setBadgeBackgroundColor({ 'color': '#4a4a4a' })
     } else {
         var notificationCount = Object.keys(pb.notifier.active).length
@@ -78,6 +87,8 @@ pb.updateIcon = function() {
             'text': (notificationCount > 0 && pb.settings.showNotificationCount) ? '' + notificationCount : ''
         })
 
-        chrome.browserAction.setBadgeBackgroundColor({ 'color': '#e85845' })
+        // Pushbullet green, with dark text so the count stays readable
+        pb.setBadgeTextColor('#15141a')
+        chrome.browserAction.setBadgeBackgroundColor({ 'color': '#4ab367' })
     }
 }
