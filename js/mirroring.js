@@ -113,7 +113,7 @@ var showMirror = function(mirror) {
             options.buttons.push({
                 'title': 'Android: ' + action.label,
                 'short_title': action.label,
-                'iconUrl': 'action_android.png',
+                'iconUrl': '/img/action_android.png',
                 'onclick': function() {
                     if (pb.local.user.pro) {
                         dismissRemote(mirror, action.trigger_key)
@@ -133,7 +133,7 @@ var showMirror = function(mirror) {
     if (mirror.conversation_iden || mirror.package_name == 'com.google.android.talk') {
         options.buttons.push({
             'title': chrome.i18n.getMessage('reply'),
-            'iconUrl': 'action_reply.png',
+            'iconUrl': '/img/action_reply.png',
             'onclick': function() {
                 if (mirror.conversation_iden) {
                     openQuickReply(mirror)
@@ -148,7 +148,7 @@ var showMirror = function(mirror) {
 
     options.buttons.push({
         'title': chrome.i18n.getMessage('dismiss'),
-        'iconUrl': 'action_cancel.png',
+        'iconUrl': '/img/action_cancel.png',
         'onclick': function() {
             dismissRemote(mirror)
         }
@@ -209,7 +209,7 @@ var muteButton = function(mirror) {
 
         undo.buttons = [{
             'title': chrome.i18n.getMessage('unmute_app', [mirror.application_name]),
-            'iconUrl': 'action_undo.png',
+            'iconUrl': '/img/action_undo.png',
             'onclick': function() {
                 var data = {
                     'type': 'unmute',
@@ -242,7 +242,7 @@ var muteButton = function(mirror) {
 
         undo.buttons.push({
             'title': chrome.i18n.getMessage('done'),
-            'iconUrl': 'action_tick.png',
+            'iconUrl': '/img/action_tick.png',
             'onclick': function() {
             }
         })
@@ -253,7 +253,7 @@ var muteButton = function(mirror) {
     return {
         'title': chrome.i18n.getMessage('mute_app', [mirror.application_name]),
         'short_title': chrome.i18n.getMessage('mute'),
-        'iconUrl': 'action_halt.png',
+        'iconUrl': '/img/action_halt.png',
         'onclick': function() {
             mute()
         }
@@ -387,7 +387,7 @@ var openQuickReply = function(mirror) {
     pb.log('Opening quick-reply for ' + notificationKey(mirror))
 
     var spec = {
-        'url': 'quick-reply.html',
+        'url': '/html/quick-reply.html',
         'width': 320,
         'height': 370
     }

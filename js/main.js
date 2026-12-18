@@ -23,7 +23,7 @@ var main = function() {
     localStorage.lastVersion = pb.version
 
     if (pb.settings.needsDataApproval) {
-        pb.openTab('/welcome.html')
+        pb.openTab('/html/welcome.html')
     }
 
     getApiKey(function(apiKey) {
@@ -111,7 +111,7 @@ var showSignInNotification = function() {
             'key': 'sign_in',
             'title': chrome.i18n.getMessage('thanks_for_installing_title'),
             'message': chrome.i18n.getMessage('thanks_for_installing_message'),
-            'iconUrl': 'icon_48.png',
+            'iconUrl': '/img/icon_48.png',
             'onclick': function() {
                 pb.openTab('https://www.pushbullet.com/signin?source=' + pb.browser)
             }

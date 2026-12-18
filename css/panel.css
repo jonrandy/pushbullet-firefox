@@ -160,17 +160,17 @@ body.popout {
 #notifications-empty {
     width: 100%;
     height: 100%;
-    background-image: url(bg_sam.png);
+    background-image: url(../img/bg_sam.png);
     background-size: 248px 186px;
     background-repeat: no-repeat;
     background-position: center;
 }
 .mac #notifications-empty.desktop-app {
-    background-image: url(bg_apple.png);
+    background-image: url(../img/bg_apple.png);
     background-size: 140px;
 }
 .windows #notifications-empty.desktop-app {
-    background-image: url(bg_windows.png);
+    background-image: url(../img/bg_windows.png);
     background-size: 140px 140px;
 }
 #notifications-empty-text {
@@ -273,5 +273,5 @@ body.popout {
     padding-left: 3px;
 }
 #account-ribbon {
-    background-image: url(ic_ribbon.png);
+    background-image: url(../img/ic_ribbon.png);
 }

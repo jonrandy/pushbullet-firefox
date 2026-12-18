@@ -54,7 +54,7 @@ pb.addEventListener('signed_in', function(e) {
             var options = {}
             options.type = 'basic'
             options.key = 'sms'
-            options.iconUrl = notification.image_url || 'chip_person.png'
+            options.iconUrl = notification.image_url || '/img/chip_person.png'
             options.title = notification.title
             options.message = notification.body
             options.buttons = []
@@ -72,7 +72,7 @@ pb.addEventListener('signed_in', function(e) {
 
             options.buttons.push({
                 'title': chrome.i18n.getMessage('reply'),
-                'iconUrl': 'action_reply.png',
+                'iconUrl': '/img/action_reply.png',
                 'onclick': function() {
                     openSmsWindow(device.iden, notification.thread_id)
                     sendSmsDismissal()
@@ -81,7 +81,7 @@ pb.addEventListener('signed_in', function(e) {
 
             options.buttons.push({
                 'title': chrome.i18n.getMessage('dismiss'),
-                'iconUrl': 'action_cancel.png',
+                'iconUrl': '/img/action_cancel.png',
                 'onclick': function() {
                     sendSmsDismissal()
                 }

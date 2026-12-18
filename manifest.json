@@ -6,9 +6,9 @@
   "default_locale": "en",
   "description": "Bringing together your devices, friends, and the things you care about.",
   "icons": {
-    "16": "icon_16.png",
-    "48": "icon_48.png",
-    "128": "icon_128.png"
+    "16": "img/icon_16.png",
+    "48": "img/icon_48.png",
+    "128": "img/icon_128.png"
   },
   "homepage_url": "https://www.pushbullet.com",
   "minimum_chrome_version": "31",
@@ -29,39 +29,39 @@
     "http://*/*"
   ],
   "browser_action": {
-    "default_icon": "icon.svg",
+    "default_icon": "img/icon.svg",
     "default_title": "Pushbullet",
-    "default_popup": "panel.html"
+    "default_popup": "html/panel.html"
   },
-  "options_page": "options.html",
+  "options_page": "html/options.html",
   "background": {
     "scripts": [
-      "forge.min.js",
-      "utils.js",
-      "pb.js",
-      "http.js",
-      "analytics.js",
-      "settings.js",
-      "notifier.js",
-      "listeners.js",
-      "end-to-end.js",
-      "alive.js",
-      "awake.js",
-      "connection.js",
-      "local.js",
-      "device.js",
-      "mirroring.js",
-      "files.js",
-      "pushing.js",
-      "chats.js",
-      "pushes.js",
-      "sms.js",
-      "context-menu.js",
-      "log-request.js",
-      "pong.js",
-      "keyboard-shortcuts.js",
-      "main.js",
-      "toolbar-icon.js"
+      "js/vendor/forge.min.js",
+      "js/utils.js",
+      "js/pb.js",
+      "js/http.js",
+      "js/analytics.js",
+      "js/settings.js",
+      "js/notifier.js",
+      "js/listeners.js",
+      "js/end-to-end.js",
+      "js/alive.js",
+      "js/awake.js",
+      "js/connection.js",
+      "js/local.js",
+      "js/device.js",
+      "js/mirroring.js",
+      "js/files.js",
+      "js/pushing.js",
+      "js/chats.js",
+      "js/pushes.js",
+      "js/sms.js",
+      "js/context-menu.js",
+      "js/log-request.js",
+      "js/pong.js",
+      "js/keyboard-shortcuts.js",
+      "js/main.js",
+      "js/toolbar-icon.js"
     ],
     "persistent": true
   },
@@ -89,7 +89,7 @@
     }
   },
   "web_accessible_resources": [
-    "*.png"
+    "img/*.png"
   ],
   "browser_specific_settings": {
     "gecko": {

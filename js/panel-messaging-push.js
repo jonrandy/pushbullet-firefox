@@ -265,7 +265,7 @@ var setUpPushStreams = function() {
     if (mode == 'me') {
         var allDevicesRow = function() {
             var name = chrome.i18n.getMessage('all_of_my_devices')
-            var imageUrl = 'chip_everything.png'
+            var imageUrl = '/img/chip_everything.png'
 
             var description, descriptionCssClass
             if (latestSelfPush) {
@@ -323,7 +323,7 @@ var setUpPushStreams = function() {
     if (mode == 'friends') {
        var addFriendRow = function() {
             var name = chrome.i18n.getMessage('add_a_friend')
-            var imageUrl = 'chip_add.png'
+            var imageUrl = '/img/chip_add.png'
 
             var row = createStreamRow(imageUrl, name)
             row.onclick = function() {
@@ -337,7 +337,7 @@ var setUpPushStreams = function() {
     } else if (mode == 'following') {
         var exploreChannelsRow = function() {
             var name = chrome.i18n.getMessage('explore_channels')
-            var imageUrl = 'chip_add.png'
+            var imageUrl = '/img/chip_add.png'
 
             var row = createStreamRow(imageUrl, name)
             row.onclick = function() {
@@ -445,7 +445,7 @@ var setUpLinkAttacher = function() {
             linkTitle.value = tab.title || ''
             linkUrl.value = tab.url || ''
             linkUrl.tabId = tab.id
-            favicon.src = tab.favIconUrl || 'link.png'
+            favicon.src = tab.favIconUrl || '/img/link.png'
 
             updatePushSendIcon()
             scrollPushChat()      

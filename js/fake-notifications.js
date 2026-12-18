@@ -60,7 +60,7 @@ window.fakeNotifications.renderNotification = function(options, onclose) {
 
     if (onclose) {
         var close = document.createElement('img')
-        close.src = 'action_cancel.png'
+        close.src = '/img/action_cancel.png'
         close.className = 'fake-notification-close'
         close.onclick = onclose
         div.appendChild(close)

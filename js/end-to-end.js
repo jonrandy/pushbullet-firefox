@@ -121,9 +121,9 @@ pb.e2e.showErrorNotification = function(title, body) {
         'title': chrome.i18n.getMessage(title),
         'message': chrome.i18n.getMessage(body),
         'contextMessage': 'Pushbullet',
-        'iconUrl': 'lock.png',
+        'iconUrl': '/img/lock.png',
         'onclick': function() {
-            pb.openTab(chrome.extension.getURL('options.html#advanced'))
+            pb.openTab(chrome.extension.getURL('/html/options.html#advanced'))
         }
     }
 

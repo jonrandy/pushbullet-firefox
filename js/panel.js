@@ -24,7 +24,7 @@ var textMappings = {
 var tabId
 window.init = function() {
     if (pb.settings.needsDataApproval) {
-        pb.openTab('welcome.html')
+        pb.openTab('/html/welcome.html')
         window.close()
         return
     }

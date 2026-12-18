@@ -34,7 +34,7 @@ var updateBubbleMaxWidth = function() {
 
 var chatEmptyState = function() {
     var img = document.createElement('img')
-    img.src = 'bg_sam.png'
+    img.src = '/img/bg_sam.png'
 
     var p = document.createElement('p')
     p.textContent = chrome.i18n.getMessage('no_pushes')

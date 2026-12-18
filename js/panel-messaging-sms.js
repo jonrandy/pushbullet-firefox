@@ -302,11 +302,11 @@ var setUpThreads = function(threads) {
                 } else if (recipient.thumbnail) {
                     imageUrl = 'data:image/jpeg;base64,' + recipient.thumbnail
                 } else {
-                    imageUrl = 'chip_person.png'
+                    imageUrl = '/img/chip_person.png'
                 }
             } else {
                 name = thread.recipients.map(function(recipient) { return recipient.name }).join(', ')
-                imageUrl = 'chip_group.png'
+                imageUrl = '/img/chip_group.png'
             }
 
             var onPopOutClick = function(e) {
@@ -340,7 +340,7 @@ var setUpThreads = function(threads) {
 }
 
 var newSmsRow = function() {
-    var row = createStreamRow('chip_add.png', chrome.i18n.getMessage('new_sms_thread'))
+    var row = createStreamRow('/img/chip_add.png', chrome.i18n.getMessage('new_sms_thread'))
     row.id = 'new_sms'
     row.onclick = function() {
         selectCompose(row)

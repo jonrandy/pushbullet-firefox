@@ -250,38 +250,38 @@ utils.streamImageUrl = function(target) {
             return data.image_url
         } else if (data.icon) {
             if (data.icon == 'phone') {
-                return 'chip_phone.png'
+                return '/img/chip_phone.png'
             } else if (data.icon == 'tablet') {
-                return 'chip_tablet.png'
+                return '/img/chip_tablet.png'
             } else if (data.icon == 'desktop') {
-                return 'chip_desktop.png'
+                return '/img/chip_desktop.png'
             } else if (data.icon == 'laptop') {
-                return 'chip_laptop.png'
+                return '/img/chip_laptop.png'
             } else if (data.icon == 'browser') {
-                return 'chip_browser.png'
+                return '/img/chip_browser.png'
             }
         } else if (data.kind) {
             if (['chrome', 'safari', 'opera', 'firefox', 'edge'].indexOf(data.kind) != -1) {
-                return 'chip_browser.png'
+                return '/img/chip_browser.png'
             } else if (['windows', 'mac'].indexOf(data.kind) != -1) {
-                return 'chip_desktop.png'
+                return '/img/chip_desktop.png'
             } else if (['android', 'ios'].indexOf(data.kind) != -1) {
-                return 'chip_phone.png'
+                return '/img/chip_phone.png'
             }
         } else if (data.tag) {
-            return 'chip_channel.png'
+            return '/img/chip_channel.png'
         } else if (data.phone_type) {
             if (data.phone_type == 'mobile') {
-                return 'chip_phone.png'
+                return '/img/chip_phone.png'
             } else if (data.phone_type == 'home') {
-                return 'chip_home.png'
+                return '/img/chip_home.png'
             } else if (data.phone_type == 'work') {
-                return 'chip_work.png'
+                return '/img/chip_work.png'
             }
         } else if (data.email_normalized) {
-            return 'chip_person.png'
+            return '/img/chip_person.png'
         }
     }
 
-    return 'chip_other.png'
+    return '/img/chip_other.png'
 }

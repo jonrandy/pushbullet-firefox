@@ -275,7 +275,7 @@ var renderSmsChunks = function(thread, chunks) {
                         } else if (recipient.thumbnail) {
                             thumbnail.src = 'data:image/jpeg;base64,' + recipient.thumbnail
                         } else {
-                            thumbnail.src = 'chip_person.png'
+                            thumbnail.src = '/img/chip_person.png'
                         }
                         thumbnail.title = recipient.name
                     } else if ('recipient_index' in message) {
@@ -285,11 +285,11 @@ var renderSmsChunks = function(thread, chunks) {
                         } else if (recipient.thumbnail) {
                             thumbnail.src = 'data:image/jpeg;base64,' + recipient.thumbnail
                         } else {
-                            thumbnail.src = 'chip_person.png'
+                            thumbnail.src = '/img/chip_person.png'
                         }
                         thumbnail.title = recipient.name
                     } else {
-                        thumbnail.src = 'chip_person.png'
+                        thumbnail.src = '/img/chip_person.png'
                     }
                 } else {
                     thumbnail.src = utils.streamImageUrl(pb.local.user)

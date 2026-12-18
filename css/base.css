@@ -90,7 +90,7 @@ a:hover {
     z-index: 200;
 }
 #logo {
-    background-image: url(logo.png);
+    background-image: url(../img/logo.png);
     background-size: 264px 50px;
     width: 264px;
     height: 50px;
@@ -107,7 +107,7 @@ a:hover {
        only screen and (-o-min-device-pixel-ratio: 2),
        only screen and (min-device-pixel-ratio: 2) {
     #logo {
-       background-image: url(logo@2x.png);
+       background-image: url(../img/logo@2x.png);
     }
 }
 textarea,input[type="text"],input[type="password"] {
@@ -179,7 +179,7 @@ button:hover.gray {
 }
 @font-face {
     font-family: pushfont;
-    src: url(pushfont.woff) format('woff');
+    src: url(../fonts/pushfont.woff) format('woff');
     font-weight: normal;
     font-style: normal;
     font-feature-settings: "calt=0,liga=0"

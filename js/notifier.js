@@ -7,7 +7,7 @@ pb.notifier = {
 var listenersSetUp
 
 try {
-    pb.alertSound = new Audio('alert.ogg')
+    pb.alertSound = new Audio('/sounds/alert.ogg')
 } catch (e) {
     pb.alertSound = {
         'play': function() {
@@ -104,7 +104,7 @@ var notify = function(options) {
 
             options.buttons.unshift({
                 'title': title,
-                'iconUrl': 'action_overflow.png',
+                'iconUrl': '/img/action_overflow.png',
                 'onclick': function() {
                     openMore(options)
                 }
@@ -318,7 +318,7 @@ var openMore = function(options) {
 
     var spec = {
         'type': 'popup',
-        'url': 'more.html?key=' + options.key,
+        'url': '/html/more.html?key=' + options.key,
         'width': width,
         'height': height,
         'top': top,

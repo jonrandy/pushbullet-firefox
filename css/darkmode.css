@@ -180,5 +180,5 @@ body.darkmode {
     color: #95a5a6;
 }
 .darkmode #account-ribbon {
-    background-image: url(ic_ribbon_darkmode.png);
+    background-image: url(../img/ic_ribbon_darkmode.png);
 }
