@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
-  "name": "Pushbullet",
-  "version": "366",
+  "name": "Pushbullet Enhanced",
+  "version": "1",
   "author": "Pushbullet",
   "default_locale": "en",
   "description": "Bringing together your devices, friends, and the things you care about.",
@@ -93,7 +93,7 @@
   ],
   "browser_specific_settings": {
     "gecko": {
-      "id": "jid1-BYcQOfYfmBMd9A@jetpack"
+      "id": "jonrandy@pushbullet"
     }
   }
 }
