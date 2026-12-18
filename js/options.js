@@ -53,7 +53,7 @@ window.init = function() {
     })
 
     document.getElementById('logo-link').href = pb.www
-    document.getElementById('version').textContent = 'v' + pb.version
+    document.getElementById('version').textContent = 'v' + pb.version + '(enhanced)'
 
     if (pb.local && pb.local.user) {
         document.getElementById('account-holder').style.display = 'block'
