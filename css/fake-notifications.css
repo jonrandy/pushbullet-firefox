@@ -88,3 +88,19 @@
 .fake-notification-bottom-border {
     border-bottom: 1px solid #eee;
 }
+.fake-notification-otp {
+    cursor: pointer;
+    font-weight: bold;
+    padding: 0 3px;
+    border-radius: 3px;
+    background-color: rgba(74, 179, 103, 0.22);
+    border-bottom: 1px dashed #4ab367;
+}
+.fake-notification-otp:hover {
+    background-color: rgba(74, 179, 103, 0.45);
+}
+.fake-notification-otp.copied::after {
+    content: ' \2713  ' attr(data-copied);
+    font-weight: normal;
+    color: #4ab367;
+}

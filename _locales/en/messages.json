@@ -50,6 +50,12 @@
     "mute": {
         "message": "Mute"
     },
+    "click_to_copy": {
+        "message": "Click to copy"
+    },
+    "copied": {
+        "message": "Copied"
+    },
     "mute_app": {
         "message": "Mute $1 notifications"
     },
